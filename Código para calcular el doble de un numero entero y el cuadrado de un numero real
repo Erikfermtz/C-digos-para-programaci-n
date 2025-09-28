@@ -1,1 +1,21 @@
-
+#include <stdio.h>
+int main() {
+	/*DeclaraciC3n de variables de entrada*/
+	int nume ;
+	double numr;
+	int dnume;
+	double cnumr;
+	/*Ingreso de datos*/
+	printf("Hola , este es un programa para calcular el doble de un nC:mero entero y el cuadrado de un nC:mero real \n\t\t\t\t\tBIENVENIDO!!!!!!!");
+	printf("\nIngresa el nC:mero entero =");
+	scanf("%i",& nume);
+	printf("Ingresa el nC:mero real =");
+	scanf("%lf",& numr);
+//Se hacen los cC!lculos//
+	dnume=2*nume ; //Paso para calcular el doble del numero entero//
+	cnumr=numr*numr ; //Paso para calcular el cuadrado del nC:mero real//
+//Imprimir los resultados//
+	printf("El resultado del doble del numero entero es= %i\n",dnume);//ImpresiC3n del primer esultado//
+	printf("El resultado del cuadrado de un nC:mero real es= %2lf\n",cnumr);//ImpresiC3n del segundo resultado//
+	return 0 ;
+}
